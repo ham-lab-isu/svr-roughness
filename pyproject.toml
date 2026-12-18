@@ -30,8 +30,8 @@ classifiers = [
 dev = ["pytest>=8.0"]
 
 [project.urls]
-Repository = "https://github.com/sullivanhart/svr-roughness"
-Issues = "https://github.com/sullivanhart/svr-roughness/issues"
+Repository = "https://github.com/ham-lab-isu/svr-roughness"
+Issues = "https://github.com/ham-lab-isu/svr-roughness/issues"
 
 [project.scripts]
 svr-roughness = "svr_roughness.__main__:main"
